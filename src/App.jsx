@@ -1,8 +1,14 @@
 
+import Header from './components/Header/header.jsx'
+import Hero from './components/Hero/hero.jsx'
+
 function App() {
   return (
-    <span>subscribe Zainkeepscode</span>
+    <div className="App">
+     <Header/>
+     <Hero/>
+    </div>
   );
-}
+} 
 
 export default App;
